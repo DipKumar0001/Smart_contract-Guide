@@ -1,0 +1,245 @@
+@startuml Smart_Contract_Security_Roadmap
+
+!theme cyborg
+title **🔐 Smart Contract Security Auditing Roadmap**\n//From Zero to $200-500/hr Security Auditor//
+
+' Styling
+skinparam backgroundColor #1a1a2e
+skinparam defaultFontColor white
+skinparam ArrowColor #00d4ff
+skinparam RectangleBorderColor #00d4ff
+skinparam NoteBorderColor #ffd700
+skinparam NoteBackgroundColor #2d2d44
+skinparam hyperlinkColor #00ff88
+
+' Legend
+legend right
+  |= Symbol |= Meaning |
+  | 🟢 | Beginner |
+  | 🟡 | Intermediate |
+  | 🔴 | Advanced |
+  | ⏱️ | Time Required |
+  | 💰 | Earning Potential |
+endlegend
+
+|Phase 1: Blockchain Basics|
+#16213e:🟢 **WEEK 1-2: Blockchain Fundamentals**;
+note right
+  **Free Courses:**
+  ──────────────
+  • [[https://www.coursera.org/learn/blockchain-basics Coursera Blockchain Basics]]
+  • [[https://cryptozombies.io/ CryptoZombies - Learn by Gaming]]
+  • [[https://www.youtube.com/watch?v=gyMwXuJrbJQ FreeCodeCamp 32hr Course]]
+  ──────────────
+  ⏱️ 20-30 hours
+  ✅ Understand: Blocks, Hashing, Consensus
+end note
+
+#16213e:🟢 **Concepts to Master**;
+note right
+  **Must Know:**
+  • How blockchain works
+  • Proof of Work vs Proof of Stake
+  • Wallets & Private Keys
+  • Transactions & Gas
+  • Smart Contracts basics
+  • Ethereum Virtual Machine (EVM)
+  • Block explorers (Etherscan)
+end note
+
+|Phase 2: Solidity Programming|
+#1e3a5f:🟢 **WEEK 3-4: Learn Solidity**;
+note right
+  **Resources:**
+  ──────────────
+  • [[https://cryptozombies.io/ CryptoZombies (Interactive)]]
+  • [[https://docs.soliditylang.org/ Solidity Official Docs]]
+  • [[https://solidity-by-example.org/ Solidity by Example]]
+  • [[https://www.youtube.com/watch?v=M576WGiDBdQ Patrick Collins 27hr Course]]
+  ──────────────
+  ⏱️ 40-50 hours
+end note
+
+#1e3a5f:🟢 **Solidity Concepts**;
+note right
+  **Master These:**
+  • Data types & Variables
+  • Functions & Modifiers
+  • Mappings & Arrays
+  • Structs & Enums
+  • Inheritance & Interfaces
+  • Events & Logging
+  • Error handling (require, revert)
+end note
+
+#1e3a5f:🟡 **WEEK 5: Build DApps**;
+note right
+  **Practice Projects:**
+  ──────────────
+  • [[https://docs.openzeppelin.com/contracts OpenZeppelin Contracts]]
+  • [[https://hardhat.org/tutorial Hardhat Tutorial]]
+  • [[https://book.getfoundry.sh/ Foundry Book]]
+  ──────────────
+  ⏱️ 20-30 hours
+  **Build:** Token, NFT, Simple DEX
+end note
+
+|Phase 3: Security Fundamentals|
+#2d4a6f:🟡 **WEEK 6-7: Common Vulnerabilities**;
+note right
+  **Essential Reading:**
+  ──────────────
+  • [[https://swcregistry.io/ SWC Registry (All Vulns)]]
+  • [[https://github.com/sigp/solidity-security-blog Sigp Security Blog]]
+  • [[https://consensys.github.io/smart-contract-best-practices/ ConsenSys Best Practices]]
+  ──────────────
+  ⏱️ 30-40 hours
+end note
+
+#2d4a6f:🟡 **Top 10 Vulnerabilities**;
+note right
+  **Must Know Attacks:**
+  • Reentrancy
+  • Integer Overflow/Underflow
+  • Access Control Issues
+  • Front-running
+  • Oracle Manipulation
+  • Flash Loan Attacks
+  • Denial of Service
+  • Logic Errors
+  • Signature Malleability
+  • Unchecked Returns
+end note
+
+#2d4a6f:🟡 **WEEK 8: DeFi Protocols**;
+note right
+  **Understand:**
+  ──────────────
+  • [[https://docs.uniswap.org/ Uniswap Docs]]
+  • [[https://docs.aave.com/developers Aave Docs]]
+  • [[https://docs.compound.finance/ Compound Docs]]
+  ──────────────
+  ⏱️ 20-25 hours
+  **Know:** AMMs, Lending, Staking
+end note
+
+|Phase 4: Audit Skills|
+#3d5a80:🔴 **WEEK 9-10: Audit Techniques**;
+note right
+  **Resources:**
+  ──────────────
+  • [[https://github.com/Quillhash/QuillAudit_Auditor_Roadmap QuillAudit Roadmap]]
+  • [[https://github.com/OpenCoreCH/smart-contract-auditing Smart Contract Auditing Guide]]
+  • [[https://www.youtube.com/c/PatrickCollins Patrick Collins YT]]
+  ──────────────
+  ⏱️ 40-50 hours
+end note
+
+#3d5a80:🔴 **Audit Process**;
+note right
+  **Learn Steps:**
+  • Code review methodology
+  • Documentation review
+  • Static analysis tools
+  • Manual testing
+  • Writing audit reports
+  • Severity classification
+  • Remediation verification
+end note
+
+#3d5a80:🔴 **WEEK 11-12: Security Tools**;
+note right
+  **Master These Tools:**
+  ──────────────
+  • [[https://github.com/crytic/slither Slither (Static Analysis)]]
+  • [[https://mythx.io/ MythX (Security)]]
+  • [[https://github.com/Consensys/mythril Mythril]]
+  • [[https://github.com/crytic/echidna Echidna (Fuzzing)]]
+  ──────────────
+  ⏱️ 25-30 hours
+end note
+
+|Phase 5: Practice & CTFs|
+#4a6fa5:🔴 **WEEK 13-16: Capture The Flag**;
+
+fork
+  #4a6fa5:🔴 **Ethernaut**;
+  note right
+    **Best for Beginners:**
+    [[https://ethernaut.openzeppelin.com/ Play Ethernaut]]
+    ──────────────
+    • 30+ levels
+    • Real vulnerabilities
+    • Great learning curve
+    💰 FREE
+  end note
+fork again
+  #4a6fa5:🔴 **Damn Vulnerable DeFi**;
+  note right
+    **DeFi Focused:**
+    [[https://www.damnvulnerabledefi.xyz/ Play DVDF]]
+    ──────────────
+    • Flash loans
+    • Lending exploits
+    • Real-world scenarios
+    💰 FREE
+  end note
+fork again
+  #4a6fa5:🔴 **Code4rena**;
+  note right
+    **Competitions:**
+    [[https://code4rena.com/ Code4rena]]
+    ──────────────
+    • Real audits
+    • Earn while learning
+    • Build reputation
+    💰 $500-$50,000+
+  end note
+end fork
+
+|Phase 6: Start Earning|
+#5a7fb5:💰 **WEEK 16+: Get Clients**;
+note right
+  **Platforms:**
+  ──────────────
+  • [[https://code4rena.com/ Code4rena (Competitions)]]
+  • [[https://immunefi.com/ Immunefi (Bug Bounty)]]
+  • [[https://www.sherlock.xyz/ Sherlock (Audits)]]
+  • [[https://hackerone.com/ HackerOne]]
+  ──────────────
+  **Starting:** $5K-15K per audit
+  **Expert:** $50K-100K+ per audit
+end note
+
+#5a7fb5:📁 **Build Reputation**;
+note right
+  **Steps to Success:**
+  ──────────────
+  1. Complete all CTFs
+  2. Participate in competitions
+  3. Find bugs in bounties
+  4. Write security articles
+  5. Get certified (optional)
+  6. Network with auditors
+  ──────────────
+  **Goal:** Top 100 on Code4rena
+end note
+
+|Continuous Learning|
+#6a8fc5:**📚 Stay Updated**;
+note right
+  **Follow:**
+  ──────────────
+  • [[https://rekt.news/ Rekt News (Hack Reports)]]
+  • [[https://twitter.com/blocksecteam BlockSec Twitter]]
+  • [[https://www.youtube.com/@smartcontractprogrammer Smart Contract Programmer]]
+  • [[https://discord.gg/code4rena Code4rena Discord]]
+  ──────────────
+  **Read:** Every hack post-mortem
+end note
+
+stop
+
+footer \n**💡 Total Time: 16+ weeks | Bug Bounty: $500-50K | Full Audit: $10K-100K+ | Hourly: $200-500**\n//Created for Dipesh - January 2026//
+
+@enduml
